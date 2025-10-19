@@ -1,0 +1,47 @@
+# Maven
+booking-api/target/
+booking-api/pom.xml.tag
+booking-api/pom.xml.releaseBackup
+booking-api/pom.xml.versionsBackup
+booking-api/pom.xml.next
+booking-api/release.properties
+booking-api/dependency-reduced-pom.xml
+booking-api/buildNumber.properties
+booking-api/.mvn/timing.properties
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# C++ Build
+cpp-service/build/
+cpp-service/cmake-build-*/
+*.so
+*.dylib
+*.dll
+*.a
+*.o
+
+# Docker
+.env
+
+# OS
+.DS_Store
+Thumbs.db
